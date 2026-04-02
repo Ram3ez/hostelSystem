@@ -40,7 +40,7 @@ class MainApp extends StatelessWidget {
             );
           }
 
-          return auth.isLoggedIn ? const HomeScreen() : const LoginScreen();
+          return const HomeScreen(); //auth.isLoggedIn ? const HomeScreen() : const LoginScreen();
         },
       ),
     );

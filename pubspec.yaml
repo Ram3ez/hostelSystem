@@ -1,6 +1,6 @@
 name: hostel_system
 description: "A new Flutter project."
-publish_to: 'none'
+publish_to: "none"
 version: 0.1.0
 
 environment:
@@ -16,7 +16,10 @@ dependencies:
   flutter_animate: ^4.5.2
   image_picker: ^1.2.1
   camera: ^0.11.2+1
+  camera_web: ^0.3.5
   http: ^1.2.0
+  camera_windows: ^0.2.6+4
+  path_provider: ^2.1.5
 
 dev_dependencies:
   flutter_test:
